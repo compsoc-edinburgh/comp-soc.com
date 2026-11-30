@@ -217,17 +217,14 @@ export const team2026: Committee[] = [
         ],
     },
     {
-        name: "Farhaan",
-        surname: "Mukarram",
+        name: "Rajesh",
+        surname: "Kumar",
+        image: "rajesh-2026-1.webp",
         role: Role.MASTERS_REP,
         links: [
             {
                 type: LinkType.LINKEDIN,
-                url: "https://www.linkedin.com/in/farhaan-mukarram",
-            },
-            {
-                type: LinkType.GITHUB,
-                url: "https://github.com/farhaan-mukarram",
+                url: "https://www.linkedin.com/in/rajesh-kumar-kona-649702240",
             },
         ],
     }
